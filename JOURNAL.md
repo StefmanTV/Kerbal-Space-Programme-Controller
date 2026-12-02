@@ -3,7 +3,7 @@ title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
 description: "KSP controller"
 created_at: "2026-11-24"
-total_time: "21h"
+total_time: "23h"
 ---
 
 # November 24, 2026: Making of KSP Controller
@@ -46,4 +46,16 @@ I made the Controller's base. The site I'm ordering the electrical components fr
 ![](https://fabricate.hackclub-assets.com/3cd76f8e97173f8696f710d35f824f5b1b8daf7b5783e7161b0ffe7aff87dd1f/image-png/Screenshot_20261129_180537.png)
 
 **Total time spent: 2h**
+
+# December 2, 2026: Finished CAD
+
+I haven't progressed much the last few days because I moved out to a new house. Today I finished the CAD. I decided that I wont make a hinge for the controller to open but rather just close it with bolts. The only thing remaining is to make an opening for the THROTTLE which i cannot make because the site I'm ordering parts from doesn't have the dimensions of the slide potentiometer.
+
+![](https://fabricate.hackclub-assets.com/3b37ab6785f6403dc85732675ddbe75a3f4d13c7d89060a9115b8ecafd43a10e/image-png/Screenshot_20261202_233102.png)
+![](https://fabricate.hackclub-assets.com/62e192f491609d3aec5160155f7c7ac720b5643e0b3cf8e2b1e42c02be2e2f73/image-png/Screenshot_20261202_233050.png)
+![](https://fabricate.hackclub-assets.com/a760edab7dff8342e4e499ae3be26482de48f76995a8ed35f7542597737a0717/image-png/Screenshot_20261202_233038.png)
+![](https://fabricate.hackclub-assets.com/5bb63e5dd88641ae04ef4c1065ad35aeed1853c23fea95ab6ebf7f833749c223/image-png/Screenshot_20261202_233027.png)
+
+**Total time spent: 2h**
+
 

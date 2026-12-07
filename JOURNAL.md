@@ -3,7 +3,7 @@ title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
 description: "KSP controller"
 created_at: "2026-11-24"
-total_time: "23h"
+total_time: "23h 30m"
 ---
 
 # November 24, 2026: Making of KSP Controller
@@ -57,5 +57,15 @@ I haven't progressed much the last few days because I moved out to a new house. 
 ![](https://fabricate.hackclub-assets.com/5bb63e5dd88641ae04ef4c1065ad35aeed1853c23fea95ab6ebf7f833749c223/image-png/Screenshot_20261202_233027.png)
 
 **Total time spent: 2h**
+
+# December 4, 2026: Made slide potentiometer hole
+<!-- fabricate:entry 4691 -->
+
+Today the slide potentiometer I wanted to buy from the beginning was available, and it had its dimensions so I made the hole where the knob will go on the throttle on freeCAD.
+
+![](https://fabricate.hackclub-assets.com/2fe60caad580389c9d68e4ad0836e395ada632d42d48a64583ef10ca80527aea/image-png/Screenshot_20261205_004410.png)
+
+**Total time spent: 30m**
+
 
 

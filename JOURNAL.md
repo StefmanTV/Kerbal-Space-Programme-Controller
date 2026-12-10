@@ -3,11 +3,10 @@ title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
 description: "KSP controller"
 created_at: "2026-11-24"
-total_time: "26h 30m"
+total_time: "26h 48m"
 ---
 
 # November 24, 2026: Making of KSP Controller
-<!-- fabricate:entry 3843 -->
 
 I actually started working on this project almost a week ago. I made a prototype project mainly to understand how the software worked. It didn't go really well so I started a new one. I am using Arduino Leonardo as all I need is to input things not output. At first I was going to add a wheel to change between the different SAS modes, but I eventually got overwhelmed by that idea. I started by adding a "STAGE" button(which was really easy) and then proceeded with the "MAP" button, which tbh was a little tricky. After that I added the SAS and RCS switches. I want two joysticks, one to move the spaceship normally, while the other to move it using RCS. I made the RCS joystick to read x and y values only then RCS switch is on. Later that day I made the time forward and backward buttons, which were an idea of my best friend. I worked for about an hour yesterday at night and I made the throttle. I am using a slide potentiometer for this. To be honest, I had NO idea how to make it so I used AI to make it. I didn't actually learn anything from it as I just copy-pasted it. The next day I felt bad about it so I deleted the AI code and made my own. I asked some help from my friend with the map function on code.
 
@@ -19,7 +18,6 @@ I actually started working on this project almost a week ago. I made a prototype
 **Total time spent: 11h**
 
 # November 26, 2026: Working on proportions
-<!-- fabricate:entry 3968 -->
 
 The last two days I've been learning Blender so I decided to test my skills by making the Controller in Blender. I want to see how good every component will look on the board. I'ts been a hard two days, Blender is hard. I'll probably make a CAD in the next few days.
 
@@ -30,7 +28,6 @@ The last two days I've been learning Blender so I decided to test my skills by m
 **Total time spent: 5h**
 
 # November 27, 2026: Made a 3D design on Blender
-<!-- fabricate:entry 4071 -->
 
 I finished the design, I thing everything looks great! I had some problems with the positioning of the rings in the joysticks for some reason, but I made it.
 
@@ -41,7 +38,6 @@ I finished the design, I thing everything looks great! I had some problems with 
 **Total time spent: 3h**
 
 # November 29, 2026: Making the CAD
-<!-- fabricate:entry 4197 -->
 
 I made the Controller's base. The site I'm ordering the electrical components from doesn't have the dimensions of the slide potentiometer, so i didn't put much effort in making it in freeCAD. Everything else is great, I have made holes for each component. The only thing remaining is the bottom of the base, I want it to be able to open and close, and the design of the joysticks.
 
@@ -52,7 +48,6 @@ I made the Controller's base. The site I'm ordering the electrical components fr
 **Total time spent: 2h**
 
 # December 2, 2026: Finished CAD
-<!-- fabricate:entry 4446 -->
 
 I haven't progressed much the last few days because I moved out to a new house. Today I finished the CAD. I decided that I wont make a hinge for the controller to open but rather just close it with bolts. The only thing remaining is to make an opening for the THROTTLE which i cannot make because the site I'm ordering parts from doesn't have the dimensions of the slide potentiometer.
 
@@ -64,7 +59,6 @@ I haven't progressed much the last few days because I moved out to a new house. 
 **Total time spent: 2h**
 
 # December 4, 2026: Made slide potentiometer hole
-<!-- fabricate:entry 4691 -->
 
 Today the slide potentiometer I wanted to buy from the beginning was available, and it had its dimensions so I made the hole where the knob will go on the throttle on freeCAD.
 
@@ -73,7 +67,6 @@ Today the slide potentiometer I wanted to buy from the beginning was available, 
 **Total time spent: 30m**
 
 # December 9, 2026: Made schematic and joystick design
-<!-- fabricate:entry 5665 -->
 
 Schematic isn't going that well as I'm just learning KiCAD. Also I couldn't find anywhere anything about slide potentiometers and joysticks for KiCAD. I'm trying to make a joystick design on FreeCAD. I firstly tried one of those fancy, airplane joysticks(without buttons but it was too hard for me so I gave up. I made a simple arcade joystick which still needs some improvements.
 (first 2 images are my inspo)
@@ -85,3 +78,10 @@ Schematic isn't going that well as I'm just learning KiCAD. Also I couldn't find
 
 **Total time spent: 3h**
 
+# December 10, 2026: Made joystick improvements
+
+I hollowed out the inside sphere to make it lighter. I had already made a sphere for the outside so I know how to do it. The only thing that challenged me was to find the groove function.
+
+![](https://fabricate.hackclub-assets.com/2088cca288941d8f6180345d2207800c3a7c02fae95978d1973773030f96317a/image-png/Screenshot_20261210_183941.png)
+
+**Total time spent: 18m**

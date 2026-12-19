@@ -17,7 +17,7 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 **BOM**
 | Part | Type | Qty | Unit Price (EUR) | Line Total (EUR) | Link | Vendor | Funding | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| RED BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com | Grobotronics | Grant | |
+| RED BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com/dome-push-button-4cm-red.html | Grobotronics | Grant | |
 | BLUE BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com | Grobotronics | Grant | |
 | SWITCHES | Part | 2 | €0.50 | €1.00 | https://grobotronics.com | Grobotronics | Grant | |
 | JOYSTICKS | Part | 2 | €2.20 | €4.40 | https://grobotronics.com | Grobotronics | Grant | |

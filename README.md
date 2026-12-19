@@ -18,12 +18,12 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 | Part | Type | Qty | Unit Price (EUR) | Line Total (EUR) | Link | Vendor | Funding | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | RED BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com/dome-push-button-4cm-red.html | Grobotronics | Grant | |
-| BLUE BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com | Grobotronics | Grant | |
-| SWITCHES | Part | 2 | €0.50 | €1.00 | https://grobotronics.com | Grobotronics | Grant | |
-| JOYSTICKS | Part | 2 | €2.20 | €4.40 | https://grobotronics.com | Grobotronics | Grant | |
-| SQUARE WHITE BUTTONS | Part | 2 | €1.20 | €2.40 | https://grobotronics.com | Grobotronics | Grant | |
-| ARDUINO LEONARDO | Part | 1 | €26.90 | €26.90 | https://grobotronics.com | Grobotronics | Grant | |
-| SLIDE POTENTIOMETER | Part | 1 | €3.50 | €3.50 | https://grobotronics.com | Grobotronics | Grant | |
+| BLUE BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com/dome-push-button-4cm-blue.html | Grobotronics | Grant | |
+| SWITCHES | Part | 2 | €0.50 | €1.00 | https://grobotronics.com/rocker-switch-on-off.html | Grobotronics | Grant | |
+| JOYSTICKS | Part | 2 | €2.20 | €4.40 | https://grobotronics.com/thumb-joystick-module.html | Grobotronics | Grant | |
+| SQUARE WHITE BUTTONS | Part | 2 | €1.20 | €2.40 | https://grobotronics.com/arcade-push-button-square-illuminated-white-33x33mm.html | Grobotronics | Grant | |
+| ARDUINO LEONARDO | Part | 1 | €26.90 | €26.90 | https://grobotronics.com/arduino-leonardo.html | Grobotronics | Grant | |
+| SLIDE POTENTIOMETER | Part | 1 | €3.50 | €3.50 | https://grobotronics.com/slide-pot-x-large-10k-linear-taper.html | Grobotronics | Grant | |
 | **SHIPPING** | Shipping | 1 | €3.20 | €3.20 | | Grobotronics | Grant | |
 | **Total** | | **11** | | **€49.40** | | | | |
 

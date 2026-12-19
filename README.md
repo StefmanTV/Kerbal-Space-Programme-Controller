@@ -15,16 +15,19 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 <img width="498" height="649" alt="Screenshot_20261209_225256" src="https://github.com/user-attachments/assets/9d3eebea-d5df-45bb-86a0-433218d2f3d0" style="display: block;" />
 
 **BOM**
-Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
-RED BUTTON,Part,1,4.00,4.00,https://grobotronics.com/dome-push-button-4cm-red.html,,Grant,
-BLUE BUTTON,Part,1,4.00,4.00,https://grobotronics.com/dome-push-button-4cm-blue.html,,Grant,
-SWITCHES,Part,2,0.50,1.00,https://grobotronics.com/rocker-switch-on-off.html,,Grant,
-JOYSTICKS,Part,2,2.20,4.40,https://grobotronics.com/thumb-joystick-module.html,,Grant,
-SQUARE WHITE BUTTONS,Part,2,1.20,2.40,https://grobotronics.com/arcade-push-button-square-illuminated-white-33x33mm.html,,Grant,
-ARDUINO LEONARDO,Part,1,26.90,26.90,https://grobotronics.com/arduino-leonardo.html,,Grant,
-SLIDE POTENTIOMETER,Part,1,3.50,3.50,https://grobotronics.com/slide-pot-x-large-10k-linear-taper.html,,Grant,
-SHIPPING,Shipping,1,3.20,3.20,,,Grant,
-Total,,,,49.40,,,,
+
+| Part | Type | Qty | Unit Price (EUR) | Line Total (EUR) | Vendor | Funding |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| [RED BUTTON](https://grobotronics.com) | Part | 1 | €4.00 | €4.00 | Grobotronics | Grant |
+| [BLUE BUTTON](https://grobotronics.com) | Part | 1 | €4.00 | €4.00 | Grobotronics | Grant |
+| [SWITCHES](https://grobotronics.com) | Part | 2 | €0.50 | €1.00 | Grobotronics | Grant |
+| [JOYSTICKS](https://grobotronics.com) | Part | 2 | €2.20 | €4.40 | Grobotronics | Grant |
+| [SQUARE WHITE BUTTONS](https://grobotronics.com) | Part | 2 | €1.20 | €2.40 | Grobotronics | Grant |
+| [ARDUINO LEONARDO](https://grobotronics.com) | Part | 1 | €26.90 | €26.90 | Grobotronics | Grant |
+| [SLIDE POTENTIOMETER](https://grobotronics.com) | Part | 1 | €3.50 | €3.50 | Grobotronics | Grant |
+| **SHIPPING** | Shipping | 1 | €3.20 | €3.20 | Grobotronics | Grant |
+| **Total** | | **11** | | **€49.40** | | |
+
 
 
 

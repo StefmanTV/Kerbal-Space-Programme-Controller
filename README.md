@@ -14,6 +14,17 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 <img width="1115" height="454" alt="Screenshot_20261202_233027" src="https://github.com/user-attachments/assets/7c835b4d-1b87-45fb-91a7-3b82056d78b7" style="display: block;" />
 <img width="498" height="649" alt="Screenshot_20261209_225256" src="https://github.com/user-attachments/assets/9d3eebea-d5df-45bb-86a0-433218d2f3d0" style="display: block;" />
 
+**BOM**
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+RED BUTTON,Part,1,4.00,4.00,https://grobotronics.com/dome-push-button-4cm-red.html,,Grant,
+BLUE BUTTON,Part,1,4.00,4.00,https://grobotronics.com/dome-push-button-4cm-blue.html,,Grant,
+SWITCHES,Part,2,0.50,1.00,https://grobotronics.com/rocker-switch-on-off.html,,Grant,
+JOYSTICKS,Part,2,2.20,4.40,https://grobotronics.com/thumb-joystick-module.html,,Grant,
+SQUARE WHITE BUTTONS,Part,2,1.20,2.40,https://grobotronics.com/arcade-push-button-square-illuminated-white-33x33mm.html,,Grant,
+ARDUINO LEONARDO,Part,1,26.90,26.90,https://grobotronics.com/arduino-leonardo.html,,Grant,
+SLIDE POTENTIOMETER,Part,1,3.50,3.50,https://grobotronics.com/slide-pot-x-large-10k-linear-taper.html,,Grant,
+SHIPPING,Shipping,1,3.20,3.20,,,Grant,
+Total,,,,49.40,,,,
 
 
 

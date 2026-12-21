@@ -3,7 +3,7 @@ title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
 description: "KSP controller"
 created_at: "2026-11-24"
-total_time: "26h 48m"
+total_time: "29h 48m"
 ---
 
 # November 24, 2026: Making of KSP Controller
@@ -93,3 +93,13 @@ I hollowed out the inside sphere to make it lighter. I had already made a sphere
 ![](https://fabricate.hackclub-assets.com/2088cca288941d8f6180345d2207800c3a7c02fae95978d1973773030f96317a/image-png/Screenshot_20261210_183941.png)
 
 **Total time spent: 18m**
+
+# December 21, 2026: MADE PROPORTION CHANGES AND FULL ASSEMBLY
+<!-- fabricate:entry 7291 -->
+
+I searched everywhere to find the proportions of the components that didn't have the info in the website I'm ordering from. I eventually did but I will 100% measure everything when they arrive just to be sure and that the CAD is right. I also made 3D models of every components in FreeCAD and they turned out pretty well. I also did a remodel of the joysticks. The assembly was REALLY easy, I don't think it took more than 30 minutes.
+
+![](https://fabricate.hackclub-assets.com/6e52faa9b8636a6b6709c571c4390620e1508cf46f479269fc08f34502b270ed/image-png/Screenshot_20261221_220048.png)
+![](https://fabricate.hackclub-assets.com/bc1b5aee8d5f34260601f43be93f76117cc7b251d9b4aefb36a1f0377d874acc/image-png/Screenshot_20261221_220031.png)
+
+**Total time spent: 3h**

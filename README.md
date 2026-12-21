@@ -28,6 +28,12 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 | **SHIPPING** | Shipping | 1 | €3.20 | €3.20 | | Grobotronics | Grant | |
 | **Total** | | **11** | | **€49.40** | | | | |
 
+**ASSEMBLY**
+First of all I'm going to wire every electrical component to the Arduino Leonardo and then write the code to be able to match KSP's buttons.
+Then I'm going to glue every component to the holes they belong or if I see that that's not working I'm going to make some minor changes in the Main Body of the controller.
+Lastly, when every component is in their places I'm going to screw in the bottom part of it and then I'm gonna play KSP.
+
+
 
 
 

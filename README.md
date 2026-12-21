@@ -25,7 +25,7 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 | ARDUINO LEONARDO | Part | 1 | €26.90 | €26.90 | https://grobotronics.com/arduino-leonardo.html | Grobotronics | Grant | |
 | SLIDE POTENTIOMETER | Part | 1 | €3.50 | €3.50 | https://grobotronics.com/slide-potentiometer-module-10kohm.html | Grobotronics | Grant | |
 | **SHIPPING** | Shipping | 1 | €3.20 | €3.20 | | Grobotronics | Grant | |
-| **Total** | | **11** | | **€47.50** | | | | |
+| **Total** | | **11** | | **€49.40** | | | | |
 
 
 

@@ -2,12 +2,15 @@
 As the name says, I am making a KSP controller, which I think is really cool. I saw a guy who ordered parts from a company to make his controller for KSP and I thought if I could built it myself.
 
 **Wiring diagram**
+
 <img width="817" alt="Wiring diagram" src="https://github.com/user-attachments/assets/c1383956-448e-443b-9774-f26e1a874184" style="display: block;" />
 
 **Cart**
+
 <img width="898" alt="Cart" src="https://github.com/user-attachments/assets/55d4886d-7c29-45cc-8155-b72e49c0a72c" style="display: block;" />
 
 **CADS, BLENDER**
+
 <img width="1920" height="1080" alt="renderKSP" src="https://github.com/user-attachments/assets/feb07af0-15a6-4b1c-bf39-51077713c5f9" style="display: block;" />
 <img width="970" height="511" alt="Screenshot_20261202_233102" src="https://github.com/user-attachments/assets/6ca09d6e-0517-40f7-b97b-fbe2c05456bd" style="display: block;" />
 <img width="1115" height="454" alt="Screenshot_20261202_233027" src="https://github.com/user-attachments/assets/7c835b4d-1b87-45fb-91a7-3b82056d78b7" style="display: block;" />
@@ -16,6 +19,7 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 
 
 **BOM**
+
 | Part | Type | Qty | Unit Price (EUR) | Line Total (EUR) | Link | Vendor | Funding | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | RED BUTTON | Part | 1 | €4.00 | €4.00 | https://grobotronics.com/dome-push-button-4cm-red.html | Grobotronics | Grant | |
@@ -29,6 +33,7 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 | **Total** | | **11** | | **€49.40** | | | | |
 
 **ASSEMBLY**
+
 First of all I'm going to wire every electrical component to the Arduino Leonardo and then write the code to be able to match KSP's buttons.
 Then I'm going to glue every component to the holes they belong or if I see that that's not working I'm going to make some minor changes in the Main Body of the controller.
 Lastly, when every component is in their places I'm going to screw in the bottom part of it and then I'm gonna play KSP.

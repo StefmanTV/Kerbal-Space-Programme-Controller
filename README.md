@@ -1,11 +1,10 @@
 # Kerbal-Space-Programme-Controller
 As the name says, I am making a KSP controller, which I think is really cool. I saw a guy who ordered parts from a company to make his controller for KSP and I thought if I could built it myself.
-**Wiring diagram**
 
+**Wiring diagram**
 <img width="817" alt="Wiring diagram" src="https://github.com/user-attachments/assets/c1383956-448e-443b-9774-f26e1a874184" style="display: block;" />
 
 **Cart**
-
 <img width="898" alt="Cart" src="https://github.com/user-attachments/assets/55d4886d-7c29-45cc-8155-b72e49c0a72c" style="display: block;" />
 
 **CADS, BLENDER**
@@ -13,6 +12,8 @@ As the name says, I am making a KSP controller, which I think is really cool. I 
 <img width="970" height="511" alt="Screenshot_20261202_233102" src="https://github.com/user-attachments/assets/6ca09d6e-0517-40f7-b97b-fbe2c05456bd" style="display: block;" />
 <img width="1115" height="454" alt="Screenshot_20261202_233027" src="https://github.com/user-attachments/assets/7c835b4d-1b87-45fb-91a7-3b82056d78b7" style="display: block;" />
 <img width="498" height="649" alt="Screenshot_20261209_225256" src="https://github.com/user-attachments/assets/9d3eebea-d5df-45bb-86a0-433218d2f3d0" style="display: block;" />
+<img width="769" height="545" alt="Screenshot_20261221_220031" src="https://github.com/user-attachments/assets/d2b44662-27fe-4fbd-a7b2-0d0691513ef5" style="display: block;" />
+
 
 **BOM**
 | Part | Type | Qty | Unit Price (EUR) | Line Total (EUR) | Link | Vendor | Funding | Notes |

@@ -3,7 +3,7 @@ title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
 description: "KSP controller"
 created_at: "2026-11-24"
-total_time: "29h 48m"
+total_time: "32h 48m"
 ---
 
 # November 24, 2026: Making of KSP Controller
@@ -103,3 +103,15 @@ I searched everywhere to find the proportions of the components that didn't have
 ![](https://fabricate.hackclub-assets.com/bc1b5aee8d5f34260601f43be93f76117cc7b251d9b4aefb36a1f0377d874acc/image-png/Screenshot_20261221_220031.png)
 
 **Total time spent: 3h**
+
+# December 22, 2026: Made the assembly a bit better + joystick redesign
+<!-- fabricate:entry 7428 -->
+
+I spent too much time making the letters and the arrows on the buttons. It was kinda difficult in the beginning but after some time I got the hang of it. I also added the grooves on the joysticks to make them look a bit better. Then I assembled everything in the assembly file in FreeCAD.
+
+![](https://fabricate.hackclub-assets.com/1ee502d87bbc33e6073271d2ff458b2defb348148b81e13487b06ea942009884/image-png/Screenshot_20261222_225522.png)
+![](https://fabricate.hackclub-assets.com/a5c7f2e42ef406d3f856392e0518e46c1d83bcbf252def0d60886c544edd0114/image-png/Screenshot_20261222_225508.png)
+![](https://fabricate.hackclub-assets.com/8d30a18b20d017ffdb7a12a8eab2ecfa12ff404632fa70cbb921bc44b44b6c28/image-png/Screenshot_20261222_225457.png)
+
+**Total time spent: 3h**
+

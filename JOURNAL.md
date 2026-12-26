@@ -1,7 +1,7 @@
 ---
 title: "KSP controller"
 github: "https://github.com/StefmanTV/Kerbal-Space-Programme-Controller"
-description: "KSP controller"
+description: "Controller exclusively made to make Kerbal Space Programme more cool, interesting and fun to play."
 created_at: "2026-11-24"
 total_time: "32h 48m"
 ---
